@@ -1,0 +1,6 @@
+streamlit
+yfinance
+vaderSentiment
+groq
+numpy
+pandas
